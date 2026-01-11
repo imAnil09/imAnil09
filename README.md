@@ -103,10 +103,7 @@ React, Node.js, Express.js, MongoDB, LLM API
 
 ## 📊 GitHub Activity
 
-<p align="center"> 
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB&show_icons=true&hide_title=true&hide_border=true&theme=transparent" /> 
-  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB&hide_border=true&theme=transparent" /> 
-</p>
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=imAnil09&theme=dark)](https://git.io/streak-stats)
 
 ---
 
