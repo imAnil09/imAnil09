@@ -103,7 +103,25 @@ React, Node.js, Express.js, MongoDB, LLM API
 
 ## 📊 GitHub Activity
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=imAnil09&theme=dark)](https://git.io/streak-stats)
+<p align="center">
+  <img
+    src="https://github-readme-stats-fast.vercel.app/api/streak?username=imAnil09&theme=dark"
+    height="50%"
+  />
+  &nbsp;
+  <img
+    src="https://github-readme-stats-fast.vercel.app/api?username=imAnil09&show_icons=true&theme=dark#gh-dark-mode-only"
+    height="50%"
+  />
+</p>
+
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=imAnil09&theme=tokyo-night&hide_border=true"
+    alt="GitHub Activity Graph"
+    />
+</p>
 
 ---
 
