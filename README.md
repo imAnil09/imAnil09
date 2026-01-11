@@ -106,13 +106,13 @@ React, Node.js, Express.js, MongoDB, LLM API
 <p align="center">
   <img
     src="https://github-readme-stats-fast.vercel.app/api/streak?username=imAnil09&theme=dark"
-    height="40%"
+    width="100%"
   />
-  &nbsp;
+  <!-- &nbsp;
   <img
     src="https://github-readme-stats-fast.vercel.app/api?username=imAnil09&show_icons=true&theme=dark#gh-dark-mode-only"
     height="40%"
-  />
+  /> -->
 </p>
 
 
