@@ -83,22 +83,6 @@ I care deeply about:
 ![Mermaid.js](https://img.shields.io/badge/-Mermaid.js-FF3670?style=flat-square&logo=mermaid&logoColor=white)
 ![Smart Contracts](https://img.shields.io/badge/-Smart_Contracts-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
 
-
----
-
-## 🚧 What I’m Building
-
-### AI Customer Support Chatbot
-Working on a production-style AI-powered customer support system designed to handle real user queries efficiently.
-
-- Acts as a first-level support agent using company FAQs and internal documents
-- Escalates complex or low-confidence queries gracefully
-- Maintains conversation context for better user experience
-- Includes an admin dashboard for managing content and monitoring usage
-
-**Tech Stack:**  
-React, Node.js, Express.js, MongoDB, LLM API
-
 ---
 
 ## 📊 GitHub Activity
